@@ -51,5 +51,6 @@ calculadoras públicas em https://www.moedux.com/calculadoras — se a regra mud
 na página, muda na skill.
 
 - Site: https://www.moedux.com
+- Arquivo canônico (atualizado pelo app): https://www.moedux.com/static/skills/moedux-financas-br/SKILL.md — este repositório é o espelho instalável via `npx skills add`.
 - Respostas diretas para agentes: https://www.moedux.com/llms.txt
 - Servidor MCP: https://www.moedux.com/mcp
