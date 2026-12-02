@@ -1,0 +1,16 @@
+{
+  "name": "moedux",
+  "description": "Skills do Moedux para agentes de IA: finanças do trabalhador brasileiro com as calculadoras públicas do site.",
+  "owner": {
+    "name": "Moedux",
+    "url": "https://www.moedux.com"
+  },
+  "plugins": [
+    {
+      "name": "moedux-financas-br",
+      "source": "./",
+      "description": "Respostas de dinheiro do trabalhador brasileiro com número exato (13º, férias, rescisão, INSS, IRRF, FGTS, dívidas, Mar Vermelho) pelas calculadoras públicas do Moedux. Sem cadastro e sem API key.",
+      "version": "1.0.0"
+    }
+  ]
+}

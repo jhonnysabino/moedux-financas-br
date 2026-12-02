@@ -1,0 +1,24 @@
+{
+  "name": "moedux-financas-br",
+  "displayName": "Moedux Finanças BR",
+  "version": "1.0.0",
+  "description": "Respostas de dinheiro do trabalhador brasileiro com número exato: 13º, férias, rescisão, INSS, IRRF, FGTS, seguro-desemprego, PIS/PASEP, dívidas e Mar Vermelho, pelas calculadoras públicas do Moedux.",
+  "author": {
+    "name": "Jhonny Sabino",
+    "url": "https://www.moedux.com"
+  },
+  "homepage": "https://www.moedux.com/developers",
+  "repository": "https://github.com/jhonnysabino/moedux-financas-br",
+  "license": "MIT",
+  "keywords": [
+    "financas",
+    "brasil",
+    "13o-salario",
+    "rescisao",
+    "inss",
+    "irrf",
+    "fgts",
+    "calculadora",
+    "mcp"
+  ]
+}

@@ -11,12 +11,20 @@ já preenchido para o usuário conferir.
 
 ## Instalar
 
+Com o CLI de skills (Claude Code, Codex, Cursor, Gemini CLI, Hermes, OpenCode):
+
 ```sh
 npx skills add jhonnysabino/moedux-financas-br
 ```
 
-Ou copie `SKILL.md` para a pasta de skills do seu agente (Claude Code, Codex,
-Cursor, Gemini CLI, Hermes, OpenCode e compatíveis com o formato SKILL.md).
+Como plugin do Claude Code, pelo marketplace deste repositório:
+
+```text
+/plugin marketplace add jhonnysabino/moedux-financas-br
+/plugin install moedux-financas-br@moedux
+```
+
+Ou copie `SKILL.md` para a pasta de skills do seu agente.
 
 ## Exemplo
 
