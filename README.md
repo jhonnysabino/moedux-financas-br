@@ -9,6 +9,13 @@ Sem cadastro, sem API key, sem instalar binário: o agente chama o servidor MCP
 `https://www.moedux.com/mcp` e devolve o valor, a memória de cálculo e o link
 já preenchido para o usuário conferir.
 
+## English summary
+
+A Claude Skill for Brazilian worker finances (pt-BR). It answers 13º salary,
+vacation, severance, INSS/IRRF, FGTS, net pay and cash-runway ("Mar Vermelho")
+questions with exact numbers by calling Moedux's public, keyless MCP
+calculators. No account, no API key, no binary. MIT licensed.
+
 ## Instalar
 
 Com o CLI de skills (Claude Code, Codex, Cursor, Gemini CLI, Hermes, OpenCode):
